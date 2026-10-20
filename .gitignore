@@ -1,0 +1,6 @@
+.venv/
+outputs/lora/
+__pycache__/
+train.log
+*.bak
+checkpoint-*/

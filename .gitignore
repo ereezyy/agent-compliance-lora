@@ -1,6 +1,13 @@
 .venv/
-outputs/lora/
 __pycache__/
 train.log
+train_3b.log
+dpo.log
+eval_*.log
+gen_*.log
 *.bak
 checkpoint-*/
+outputs/bench/*.json
+!outputs/bench/*.metrics.json
+outputs/ref/
+outputs/lora/

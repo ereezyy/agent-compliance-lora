@@ -1,0 +1,9 @@
+{
+  "base": "Qwen/Qwen2.5-3B-Instruct",
+  "sft": "outputs/lora-3b",
+  "train_seconds": 82.6,
+  "epochs": 1,
+  "beta": 0.1,
+  "dtype": "bfloat16",
+  "ref": "implicit (peft disable_adapter)"
+}

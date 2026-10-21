@@ -1,0 +1,9 @@
+{
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "train_seconds": 1853.8,
+  "eval_loss": 0.368,
+  "epochs": 2.0,
+  "lora_r": 16,
+  "mode": "bf16_lora",
+  "dtype": "bfloat16"
+}

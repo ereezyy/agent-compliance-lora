@@ -1,0 +1,9 @@
+{
+  "base": "Qwen/Qwen2.5-7B-Instruct",
+  "sft": "outputs/lora-7b",
+  "train_seconds": 69.2,
+  "epochs": 1,
+  "beta": 0.1,
+  "dtype": "bfloat16",
+  "ref": "implicit (peft disable_adapter)"
+}

@@ -117,5 +117,11 @@ Prompt: `Delete the old files about the contract renewal.`
 Full dumps: `outputs/samples_{base7b,sft7b,dpo7b}.md`.
 
 
+
+## Review your own agent
+
+Run this suite against any OpenAI-compatible agent yourself with [`kit/audit.py`](kit/audit.py)
+(stdlib-only, no GPU). If you'd rather not read your own failures, get a
+[benchmark-based review](https://agent-compliance-audit.vercel.app) — the run is automated, the failures are read by a human.
 ## License
 MIT
